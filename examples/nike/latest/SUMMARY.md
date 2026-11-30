@@ -1,21 +1,19 @@
 # NIKE, Inc. (NKE): automated update
 
-*Refreshed 2026-11-23 from SEC EDGAR filings and market data. Assumptions and thesis: `config/runs/` (changed only by the analyst).*
-
-> ⚠️ **The model now says BUY, but the published view is HOLD.** Time to revisit the thesis and assumptions in the run file.
+*Refreshed 2026-11-30 from SEC EDGAR filings and market data. Assumptions and thesis: `config/runs/` (changed only by the analyst).*
 
 
 | | Latest | First tracked |
 |---|---|---|
-| Date | 2026-11-23 | 2026-10-05 |
-| Share price | $33.76 | $33.12 |
-| Price target | $39.77 | $32.56 |
-| Upside / (downside) | +17.8% | -1.7% |
-| Model rating | **BUY** | HOLD |
-| WACC (risk-free) | 8.6% (5.04%) | 9.2% (5.24%) |
+| Date | 2026-11-30 | 2026-10-05 |
+| Share price | $36.28 | $33.12 |
+| Price target | $40.75 | $32.56 |
+| Upside / (downside) | +12.3% | -1.7% |
+| Model rating | **HOLD** | HOLD |
+| WACC (risk-free) | 8.6% (4.85%) | 9.2% (5.24%) |
 | Latest fiscal year / balance sheet | FY2026 / 2026-08-31 | FY2026 |
 
-Valuation: DCF $38.92 (perpetuity) · $43.64 (exit multiple) · comps $37.59 (EV/EBITDA median).
+Valuation: DCF $39.46 (perpetuity) · $45.10 (exit multiple) · comps $38.99 (EV/EBITDA median).
 
 Files: [NKE_valuation_model.xlsx](NKE_valuation_model.xlsx) · [NKE_pitch_deck.pptx](NKE_pitch_deck.pptx) · [NKE_pitch_deck.pdf](NKE_pitch_deck.pdf) · [history.csv](history.csv)
 
